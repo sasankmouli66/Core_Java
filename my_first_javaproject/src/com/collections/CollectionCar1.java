@@ -20,8 +20,8 @@ public class CollectionCar1 {
 		
 		List<CollectionCar> carList = new ArrayList<>();
 		carList.add(c1);
-		 carList.add(c2);
-	     carList.add(c3);
+		carList.add(c2);
+	    carList.add(c3);
 	     carList.add(c4);
 	     carList.add(c5);
 	     carList.add(c6);
