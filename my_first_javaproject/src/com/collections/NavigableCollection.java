@@ -17,8 +17,8 @@ public class NavigableCollection {
 		
 		System.out.println(sort);
 		
-		System.out.println(sort.ceiling(29));
-		System.out.println(sort.floor(52));
+		System.out.println(sort.ceiling(65));
+		System.out.println(sort.floor(30));
 		
 		
 
